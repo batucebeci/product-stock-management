@@ -1,0 +1,34 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+
+# GitHub portfolio cleanup additions
+# GitHub portfolio cleanup
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.userosscache
+*.sln.docstates
+# Secrets / local config
+.env
+.env.*
+!.env.example
+local.properties
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+# Common generated files
+dist/
+build/
+out/
+coverage/
+# .NET / Visual Studio
+TestResults/
+packages/
